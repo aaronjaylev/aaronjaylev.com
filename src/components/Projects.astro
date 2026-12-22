@@ -1,3 +1,7 @@
+---
+import { notableProjects } from '../config/resume';
+---
+
 <!-- Featured Projects -->
 <section id="projects" class="py-20 px-4 relative">
 	<div class="max-w-6xl mx-auto">
@@ -32,24 +36,22 @@
 
 			<!-- Project Card 2 -->
 			<div class="group relative rounded-2xl border border-slate-700 bg-slate-900/50 backdrop-blur hover:border-purple-500 transition overflow-hidden">
-				<div class="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-blue-500/10 opacity-0 group-hover:opacity-100 transition"></div>
+				<div class="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-blue-500/10 opacity-0 group-hover:opacity-100 transition pointer-events-none"></div>
 				<div class="relative p-8">
-					<h3 class="text-2xl font-bold mb-2 flex items-center gap-3"><a href="https://levtechcorp.com/" target="_blank" class="hover:text-purple-400 transition flex items-center gap-3"><img src="/screenshots/Lev-Tech-Corp-Logo.png" alt="Lev Tech Corp" class="h-8 w-auto" />Lev Tech Corp AI Automation</a></h3>
-					<p class="text-slate-400 mb-6">Built multi-channel AI automation systems using Claude/ChatGPT APIs, n8n, and Zapier. Achieved 6x increase in consultations and 80% reduction in manual outreach time for healthcare clients.</p>
+					<h3 class="text-2xl font-bold mb-2"><a href="https://juniperanswers.com" target="_blank" rel="noopener" class="hover:text-purple-400 transition">Juniper Answers AEO Scanner and AI Automation</a></h3>
+					<p class="text-slate-400 mb-6">An AI search (AEO) scanning tool and API that checks a website's technical health, page content and visibility in ChatGPT, then emails the report to the lead and texts a link to view it online. Alongside it, AI voice receptionist agents and AI-powered outreach that cut manual outreach time by 80%.</p>
 					<div class="flex flex-wrap gap-2 mb-6">
-						<span class="px-3 py-1 rounded-full text-sm bg-green-500/20 text-green-300 border border-green-500/30">Claude API</span>
-						<span class="px-3 py-1 rounded-full text-sm bg-blue-500/20 text-blue-300 border border-blue-500/30">Automation</span>
-						<span class="px-3 py-1 rounded-full text-sm bg-yellow-500/20 text-yellow-300 border border-yellow-500/30">n8n/Zapier</span>
-						<span class="px-3 py-1 rounded-full text-sm bg-red-500/20 text-red-300 border border-red-500/30">Twilio</span>
-						<span class="px-3 py-1 rounded-full text-sm bg-purple-500/20 text-purple-300 border border-purple-500/30">GoHighLevel</span>
-						<span class="px-3 py-1 rounded-full text-sm bg-orange-500/20 text-orange-300 border border-orange-500/30">Mailgun</span>
+						<span class="px-3 py-1 rounded-full text-sm bg-blue-500/20 text-blue-300 border border-blue-500/30">SEO</span>
+						<span class="px-3 py-1 rounded-full text-sm bg-blue-500/20 text-blue-300 border border-blue-500/30">AEO</span>
+						<span class="px-3 py-1 rounded-full text-sm bg-blue-500/20 text-blue-300 border border-blue-500/30">AI Voice Agents</span>
+						<span class="px-3 py-1 rounded-full text-sm bg-blue-500/20 text-blue-300 border border-blue-500/30">RAG</span>
+						<span class="px-3 py-1 rounded-full text-sm bg-blue-500/20 text-blue-300 border border-blue-500/30">ElevenLabs</span>
+						<span class="px-3 py-1 rounded-full text-sm bg-blue-500/20 text-blue-300 border border-blue-500/30">Claude API</span>
+						<span class="px-3 py-1 rounded-full text-sm bg-blue-500/20 text-blue-300 border border-blue-500/30">n8n/Zapier</span>
+						<span class="px-3 py-1 rounded-full text-sm bg-blue-500/20 text-blue-300 border border-blue-500/30">Twilio</span>
 						<span class="px-3 py-1 rounded-full text-sm bg-blue-500/20 text-blue-300 border border-blue-500/30">Astro</span>
-						<span class="px-3 py-1 rounded-full text-sm bg-green-500/20 text-green-300 border border-green-500/30">SEO</span>
-						<span class="px-3 py-1 rounded-full text-sm bg-green-500/20 text-green-300 border border-green-500/30">AEO</span>
+						<span class="px-3 py-1 rounded-full text-sm bg-blue-500/20 text-blue-300 border border-blue-500/30">Node.js</span>
 					</div>
-					<a href="https://levtechcorp.com/" target="_blank" class="inline-block overflow-hidden rounded-xl border border-slate-600 hover:border-purple-500 transition">
-						<img src="/screenshots/Lev-Tech-Corp-website.jpg" alt="Lev Tech Corp Website" class="w-full h-auto object-cover hover:scale-105 transition" />
-					</a>
 				</div>
 			</div>
 
@@ -92,6 +94,13 @@
 					</div>
 				</div>
 			</div>
+		</div>
+
+		<div class="mt-12 max-w-4xl mx-auto">
+			<h3 class="text-2xl font-bold mb-4">More Projects</h3>
+			<ul class="space-y-2 text-slate-400">
+				{notableProjects.map((project) => <li><strong class="text-slate-200">{project.name}:</strong> {project.text}</li>)}
+			</ul>
 		</div>
 	</div>
 </section>
