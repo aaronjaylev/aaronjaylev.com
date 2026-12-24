@@ -1,0 +1,36 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout title="Website Spelling Checker" description="Enter the address of a page on your website and get a free list of the spelling mistakes and typos we find on it.">
+	<main>
+	<section class="sp-page">
+		<div class="sp-inner">
+			<h1>Website Spelling Checker</h1>
+			<p class="sp-sub">A typo on your website can cost you trust. Enter any page address and we will read that one page and list the spelling mistakes we find. It is free.</p>
+			<div id="spellcheck" data-contact="#spell-contact" style="--sc-accent:#5b5fd6"></div>
+		<script is:inline src="https://api.juniperanswers.com/spell-check.js" defer></script>
+		</div>
+	</section>
+		<div id="spell-contact" class="sp-contact" hidden>
+			<p><strong>Want help fixing your website?</strong> Send me a message.</p>
+			<div id="difsy-form"></div>
+			<script is:inline src="/contact.js"></script>
+		</div>
+		<p class="sp-home"><a href="/">Back to aaronjaylev.com</a></p>
+	</main>
+</Layout>
+
+<style>
+	.sp-page { background: transparent; padding: 4rem 1.5rem; }
+	.sp-inner { max-width: 760px; margin: 0 auto; text-align: center; }
+	.sp-inner h1 { color: #f1f5f9; font-size: 2.25rem; line-height: 1.2; font-weight: 700; margin: 0 0 1rem; }
+	.sp-sub { color: #cbd5e1; font-size: 1.15rem; line-height: 1.6; margin: 0 0 2rem; }
+	.sp-inner :global(#spellcheck) { text-align: left; }
+	.sp-inner :global(#spellcheck h2) { color: #1b1f23; }
+</style>
+<style>
+	.sp-contact { max-width: 760px; margin: 0 auto; padding: 0 1.5rem 3rem; color: #e2e8f0; }
+	.sp-contact p { margin: 0 0 1rem; }
+	.sp-home { text-align: center; padding-bottom: 3rem; color: #94a3b8; }
+</style>

@@ -30,4 +30,8 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://aaronjaylev.com/tools/spell-check</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
 </urlset>

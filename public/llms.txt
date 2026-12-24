@@ -21,3 +21,6 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+## Free tools
+- Website Spelling Checker: https://aaronjaylev.com/tools/spell-check (checks one page for spelling mistakes)
